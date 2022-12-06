@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint --max-warnings 0",
     "typechain-gen": "rm -rf src/contracts/*ts src/contracts/factories/* && typechain --target ethers-v5 --out-dir src/contracts './src/contracts/abis/*.json'",
     "codegen": "npm run graphql-gen && npm run typechain-gen",
